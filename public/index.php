@@ -108,17 +108,17 @@ if (isset($_SESSION['user_id'])) {
                         <div class="absolute top-6 left-6 right-6 bg-white rounded-lg shadow-md p-4 transform rotate-2">
                             <div class="flex items-center">
                                 <div class="h-4 w-4 rounded-full border-2 border-indigo-300"></div>
-                                <span class="ml-3 text-sm font-medium text-gray-800">Design Homepage</span>
+                                <span class="ml-3 text-sm font-medium text-gray-800">Add task</span>
                             </div>
                             <div class="mt-2 flex items-center">
                                 <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-yellow-100 text-yellow-800">In Progress</span>
-                                <span class="ml-2 text-xs text-gray-500">Due tomorrow</span>
+                                
                             </div>
                         </div>
                         <div class="absolute top-24 left-10 right-10 bg-white rounded-lg shadow-md p-4 transform -rotate-1">
                             <div class="flex items-center">
                                 <div class="h-4 w-4 rounded-full border-2 border-green-300"></div>
-                                <span class="ml-3 text-sm font-medium text-gray-800">Write Documentation</span>
+                                <span class="ml-3 text-sm font-medium text-gray-800">Update Task</span>
                             </div>
                             <div class="mt-2 flex items-center">
                                 <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Completed</span>
@@ -284,7 +284,7 @@ if (isset($_SESSION['user_id'])) {
                 </div>
             </div>
             <div class="mt-12 border-t border-gray-700 pt-8">
-                <p class="text-base text-gray-400 text-center">&copy; 2023 TaskFlow. All rights reserved.</p>
+                <p class="text-base text-gray-400 text-center">&copy; 2025 TaskFlow. All rights reserved.</p>
             </div>
         </div>
     </footer>

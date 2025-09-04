@@ -1,7 +1,7 @@
 <?php
 session_start();
 include_once '../includes/db.php';
-include_once '../includes/functions.php'; // Include the functions file
+include_once '../includes/functions.php'; 
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $username_or_email = $_POST['username_or_email'];
@@ -121,18 +121,18 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                             <div class="bg-white p-6 rounded-xl shadow-md mb-6 transform rotate-3">
                                 <div class="flex items-center mb-3">
                                     <div class="h-4 w-4 rounded-full border-2 border-indigo-300"></div>
-                                    <span class="ml-3 text-sm font-medium text-gray-800">Design Homepage</span>
+                                    <span class="ml-3 text-sm font-medium text-gray-800">Add Task</span>
                                 </div>
                                 <div class="flex items-center">
                                     <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-yellow-100 text-yellow-800">In Progress</span>
-                                    <span class="ml-2 text-xs text-gray-500">Due tomorrow</span>
+                                    
                                 </div>
                             </div>
                             
                             <div class="bg-white p-6 rounded-xl shadow-md mb-6 transform -rotate-2 ml-8">
                                 <div class="flex items-center mb-3">
                                     <div class="h-4 w-4 rounded-full border-2 border-green-300"></div>
-                                    <span class="ml-3 text-sm font-medium text-gray-800">Write Documentation</span>
+                                    <span class="ml-3 text-sm font-medium text-gray-800">Update task</span>
                                 </div>
                                 <div class="flex items-center">
                                     <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Completed</span>
